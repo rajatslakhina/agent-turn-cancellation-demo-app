@@ -85,7 +85,7 @@ What was verified, and how:
 - **Built locally** with Xcode 27.2 against TurnScope 2.1.9, resolved from GitHub (`Checking out 2.1.9 of package 'agent-turn-cancellation-kit'`).
 - **Run on a Simulator.** That exact build was installed on a dedicated iPhone 17 / iOS 27.2 Simulator and launched once per scenario in the table above (8 launches), plus one uninterrupted run. Each launch was still running when it was screenshotted, and every image in `Demo/Screenshots` comes from those launches.
 - **The scenarios are also tested.** The library's `ConsoleScenarioTests` drive this console's view model through each scenario.
-- **CI** (the badge above; history on the Actions tab). On every push to `main`, the `macos-26` runner resolves the package from GitHub and builds the app for the generic iOS Simulator destination. CI builds the app but doesn't launch it.
+- **CI** (the badge above; history on the Actions tab). On every push to `main`, the `macos-26` runner resolves the package from GitHub and builds the app for the generic iOS Simulator destination. CI builds the app but doesn't launch it. The first run, on the commit that added this app, passed (resolve and build both succeeded).
 
 ## License
 
