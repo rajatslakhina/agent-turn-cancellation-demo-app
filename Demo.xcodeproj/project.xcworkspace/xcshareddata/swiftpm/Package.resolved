@@ -1,0 +1,15 @@
+{
+  "originHash" : "64de2f2631470471ec976e62759b434ed8c84a84da8f44fba07671a047fcb7db",
+  "pins" : [
+    {
+      "identity" : "agent-turn-cancellation-kit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/rajatslakhina/agent-turn-cancellation-kit.git",
+      "state" : {
+        "revision" : "1244d219925fed4ebaf2ce1c12211b5ea45e5501",
+        "version" : "2.1.9"
+      }
+    }
+  ],
+  "version" : 3
+}
